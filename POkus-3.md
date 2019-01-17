@@ -1,0 +1,1 @@
+# Kde to asi bude?
