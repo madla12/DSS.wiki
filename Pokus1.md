@@ -1,2 +1,1 @@
-*to je on
-*tak nevim
+to je on
