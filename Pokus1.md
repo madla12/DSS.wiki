@@ -1,1 +1,2 @@
-to je on
+*to je on
+*tak nevim
